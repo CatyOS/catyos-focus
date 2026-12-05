@@ -21,6 +21,8 @@ timer interface available while you work.
 ### Full-size interface
 
 ![CatyOS Focus full-size timer interface](assets/screenshots/img.png)
+![CatyOS Focus full-size timer interface](assets/screenshots/full_img.png)
+
 
 ## Requirements
 
