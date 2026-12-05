@@ -18,10 +18,9 @@ timer interface available while you work.
 
 ## Screenshots
 
-Screenshots will be added here:
+### Full-size interface
 
-- `assets/screenshots/dark-theme.png`
-- `assets/screenshots/light-theme.png`
+![CatyOS Focus full-size timer interface](assets/screenshots/img.png)
 
 ## Requirements
 
