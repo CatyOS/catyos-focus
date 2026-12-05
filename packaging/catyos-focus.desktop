@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=CatyOS Focus
+Comment=A lightweight floating Pomodoro timer
+Exec=catyos-focus
+Terminal=false
+Categories=Utility;Office;
+StartupNotify=true
